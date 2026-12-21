@@ -71,7 +71,14 @@ nav a:hover{color:#11776c}
 @media(max-width:950px){nav.show{color:white;top:96%}nav a:hover{color:var(--mint)}#servicios>div:first-child{display:block}#servicios h2{margin-bottom:8px}}
 @media(max-width:700px){header{height:88px}header .brand img{width:108px;height:76px}.hero{min-height:clamp(440px,63svh,680px)}#list{grid-template-columns:1fr 1fr;column-gap:5vw}#list button{font-size:15px;min-height:59px;padding:9px 0}#list button:after{font-size:18px}#servicios p{font-size:15px}#servicios>div:first-child{margin-bottom:14px}#info:not([hidden]){align-items:start;flex-direction:column;padding:14px}#info a{font-size:14px;padding:0 15px}}
 @media(max-width:760px){.hero h1{font-size:9.15vw}.hero h1 em{font-size:1.07em}}
-</style></head><body><header><a class="brand" href="https://www.cleaningservices.com.ar/"><img src="assets/hogar-v3/hogar.png" alt="Cleaning Services Hogar"></a>
+header .back-home{display:inline-flex;align-items:center;justify-content:center;gap:8px;font-size:15px;font-weight:600;border:1px solid #9cbab8;border-radius:40px;padding:0 18px;min-height:44px;color:#0b454a;white-space:nowrap}
+.back-home span{font-size:20px;line-height:1}header .back-home:hover{background:#e7efeb}
+@media(min-width:951px){header nav{gap:2vw}}
+@media(max-width:950px){header .back-home{margin-left:auto}header .outline,header .burger{margin-left:0}}
+@media(max-width:520px){header{gap:8px}header .back-home{gap:4px;font-size:14px;padding:0 11px;min-height:42px}header .outline{padding:0 10px}}
+@media(max-width:380px){header .outline{display:none}}
+@media(min-width:951px) and (max-width:1100px){header{gap:12px}header nav{gap:1.4vw;font-size:14px}header .outline{padding-inline:15px}}</style></head><body><header><a class="brand" href="https://www.cleaningservices.com.ar/"><img src="assets/hogar-v3/hogar.png" alt="Cleaning Services Hogar"></a>
+<a class="back-home" href="/" aria-label="Volver al inicio"><span aria-hidden="true">←</span> Inicio</a>
 <nav id="nav"><a href="#servicios">Servicios</a><a href="#metodo">Método</a><a href="#resultados">Resultados</a><a href="#respaldo">Respaldo</a><a href="#preguntas">Preguntas</a></nav>
 <a class="btn outline" href="#contacto">Contacto ↗</a><button class="burger" aria-label="Menú" aria-expanded="false" onclick="menu()">☰</button></header><div class="hero" id="inicio"><img class="scene on" src="assets/lab-editorial.webp" alt="Sillón de lino en un living luminoso">
 

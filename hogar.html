@@ -17,113 +17,107 @@
   <meta property="og:image" content="https://www.cleaningservices.com.ar/assets/logo-hogar-oficial.webp">
   <meta name="twitter:card" content="summary">
   <link rel="icon" href="assets/logo-hogar-oficial.webp" type="image/webp">
-  <link rel="stylesheet" href="channel.css">
-  <link rel="stylesheet" href="premium-v3.css">
-  <link rel="stylesheet" href="hogar-premium.css">
   <!-- Vercel Web Analytics -->
 <script>
   window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
 </script>
 <script defer src="/_vercel/insights/script.js"></script>
-</head>
-<body class="theme-hogar">
-  <header class="channel-header">
-    <div class="container header-row">
-      <a class="brand" href="index.html" aria-label="Cleaning Services, volver al inicio">
-        <img src="assets/logo-hogar-transparent.png" alt="Cleaning Services Hogar">
-      </a>
-      <nav class="desktop-nav" aria-label="Navegación principal">
-        <a href="index.html">Inicio</a><a href="hogar.html" aria-current="page">Para hogares</a><a href="empresas.html">Para empresas</a><a href="provider.html">Para profesionales</a>
-        <a class="nav-cta" href="https://wa.me/5491158817248?text=Hola%2C%20quiero%20consultar%20por%20un%20servicio%20para%20mi%20hogar" target="_blank" rel="noopener noreferrer">Pedir orientación</a>
-      </nav>
-      <button class="menu-toggle" id="menuToggle" type="button" aria-label="Abrir menú" aria-expanded="false"><span></span><span></span><span></span></button>
-    </div>
-  </header>
-  <nav class="mobile-nav" id="mobileNav" aria-label="Navegación móvil"><a href="index.html">Inicio</a><a href="hogar.html">Para hogares</a><a href="empresas.html">Para empresas</a><a href="provider.html">Para profesionales</a><a href="#servicios">Servicios</a><a href="#sistema">Cómo trabajamos</a><a href="#contacto">Consultar</a></nav>
+<style>
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font:16px/1.55 Arial,sans-serif;color:#122e36;background:#f8f9f6;--mint:#92eadd;--pad:6.4vw}a,button{color:inherit;text-decoration:none;font:inherit;cursor:pointer}button{border:0;padding:0;background:none}img{display:block;width:100%;object-fit:cover}svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;vertical-align:middle}.hero{color:white;position:relative;isolation:isolate;min-height:clamp(660px,85svh,1080px);display:flex;flex-direction:column;padding:0 var(--pad);background:#172d31}.scene,.hero:after{position:absolute;inset:0;height:100%;z-index:-2;opacity:0;transition:opacity .6s}.scene.on{opacity:1}.scene:first-child{object-position:center 55%}.hero:after{content:'';z-index:-1;opacity:1;background:linear-gradient(90deg,rgba(3,22,28,.88),rgba(6,25,30,.57) 38%,transparent 82%),linear-gradient(0deg,#02181ec9,transparent 34%,transparent 72%,#071a1e88)}
+header,nav,.brand,.actions,.bottom,.tabs,.controls,.btn,.label,footer{display:flex;align-items:center}header,.bottom,footer{justify-content:space-between}header{height:96px;border-bottom:1px solid #ffffff40;gap:20px}.brand{gap:12px;font-size:22px;letter-spacing:-.8px;font-weight:600;line-height:1.05}.brand small{display:block;font-size:12px;letter-spacing:4px;margin-top:5px;text-transform:uppercase}.mark{width:51px;height:51px;overflow:hidden;mix-blend-mode:screen}.mark img{width:139px;max-width:none;transform:translateX(-43px);filter:grayscale(1) invert(1) contrast(3) brightness(1.8)}nav{gap:3vw;font-size:15px}nav a:hover,.tabs button:hover{color:var(--mint)}.btn{display:inline-flex;justify-content:center;gap:10px;font-size:15px;font-weight:600;border-radius:50px;padding:0 25px;min-height:54px;background:var(--mint);color:#082a30;transition:.25s}.btn:hover{background:white;color:#082a30;box-shadow:0 0 0 1px #8cbab5}.outline{color:white;border:1px solid #ffffffab;background:#ffffff0a;min-height:46px;padding:0 22px}.burger{display:none}.copy{flex:1;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;padding:70px 0 76px}.label{gap:13px;font-size:12px;text-transform:uppercase;letter-spacing:2.4px;font-weight:600;color:#16756e}.label:before{content:'';width:34px;height:1px;background:currentColor}.hero .label{color:var(--mint)}h1,h2,h3,p{margin:0}h1,h2{letter-spacing:-.061em;font-weight:400;line-height:1.03}h1{font-size:clamp(64px,6.35vw,120px);margin:24px 0}em{font-family:Georgia,'Times New Roman',serif;font-weight:400;letter-spacing:-.052em;color:#13796e}h1 em{display:block;color:var(--mint);font-size:1.1em}.copy p{max-width:490px;font-size:clamp(18px,1.38vw,23px);line-height:1.55;color:#f5f8f8;text-wrap:pretty}.actions{gap:32px;margin-top:34px}.play{display:flex;align-items:center;gap:12px;font-size:15px}.play span,.controls button,.close{display:grid;place-items:center;width:46px;height:46px;border:1px solid #ffffff85;border-radius:50%}.play span:after{content:'';border-left:11px solid;border-block:7px solid transparent;margin-left:3px}.controls button:hover,.play:hover span{background:#ffffff36}.bottom{margin-bottom:34px;gap:24px}.tabs{width:min(58%,680px)}.tabs button{flex:1;text-align:left;color:#ffffffc9;display:flex;gap:12px;align-items:center;padding:17px 0;border-bottom:2px solid #ffffff45;font-size:17px}.tabs [aria-pressed=true]{border-color:var(--mint);color:white}.tabs [aria-pressed=true] svg{color:var(--mint)}.controls{gap:12px}.controls span{font-size:14px;letter-spacing:2px;margin-right:12px}
+section{padding:clamp(60px,6.2vw,136px) var(--pad)}h2{font-size:clamp(44px,4.6vw,92px);margin:16px 0 36px}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}.card{text-align:left;position:relative;overflow:hidden;border-radius:14px;aspect-ratio:1.1;color:white;background:#173239}.card img{height:100%;transition:transform .6s}.card:hover img{transform:scale(1.05)}.card span{position:absolute;inset:0;padding:7%;display:flex;flex-direction:column;justify-content:flex-end;background:linear-gradient(transparent 25%,#031b23eb)}.card b{font-size:clamp(30px,3vw,60px);letter-spacing:-.045em;font-weight:400}.card u{text-underline-offset:5px;font-size:15px}.split{display:grid;grid-template-columns:1.1fr 1fr;gap:7vw;align-items:center;background:#092830;color:white}.split .label,.split em{color:var(--mint)}.split>img{height:100%;min-height:470px;border-radius:12px}.split h2{margin-bottom:26px}.split p{color:#dae4e6;font-size:18px}.split .btn{margin-top:25px}details{border-top:1px solid #8ca2a777;padding:18px 0}summary{cursor:pointer;font-size:19px;list-style:none}summary:after{content:'+';float:right}details[open] summary:after{content:'−'}details p{padding-top:12px}.compare{position:relative;aspect-ratio:16/10;overflow:hidden;border-radius:12px;--pct:50%}.compare img,.compare input{position:absolute;inset:0;height:100%;width:100%;margin:0}.compare input{opacity:0;cursor:ew-resize}.compare:focus-within{outline:3px solid teal}.compare img+img{clip-path:inset(0 calc(100% - var(--pct)) 0 0)}.bar{position:absolute;height:100%;width:2px;left:var(--pct);background:white;display:grid;place-items:center}.bar:before{content:'‹  ›';position:absolute;white-space:pre;width:52px;text-align:center;line-height:52px;background:white;border-radius:50%;font-size:23px}.compare small{position:absolute;background:#092830cf;color:white;padding:6px 15px;top:15px;left:15px;border-radius:30px}.compare small+small{left:auto;right:15px}.note{margin-top:12px;color:#52686b;font-size:14px}footer{background:#092830;color:white;gap:25px;flex-wrap:wrap;padding:40px var(--pad)}dialog{width:min(92vw,560px);padding:0;border:0;border-radius:18px;color:#102d34}dialog::backdrop{background:#031a20ba;backdrop-filter:blur(5px)}.close{position:absolute;right:14px;top:14px;background:#092830;color:white;font-size:26px;z-index:3}.content{padding:38px 30px}.content h2{font-size:40px;margin:18px 0}.content .btn{margin-top:20px}.content a.row{display:block;border-top:1px solid #ccd8d8;padding:18px 0}.row b{display:block;font-size:21px}.row:hover{color:teal}dialog img{height:230px}video{display:block;width:100%}dialog:has(video){width:min(92vw,1000px);background:#081e25}
+@media(max-width:950px){body{--pad:5vw}nav{display:none}nav.show{display:flex;position:absolute;top:80px;left:5%;right:5%;background:#0d3036;flex-direction:column;align-items:stretch;padding:24px;gap:20px;border-radius:12px;z-index:5}.burger{display:block;font-size:25px}header .outline{margin-left:auto}.tabs{width:70%}.grid{gap:12px}.card{aspect-ratio:.8}.split{grid-template-columns:1fr}.split>img{min-height:0;max-height:460px}}
+@media(max-width:680px){body{--pad:6vw}.hero{min-height:clamp(635px,88svh,850px)}.scene:first-child{object-position:72% center}.hero:after{background:linear-gradient(0deg,#031b22ee,transparent 48%,#091b2140),linear-gradient(90deg,#03191fd9,#041a2145)}header{height:77px;gap:12px}.brand{font-size:18px;gap:8px}.brand small{font-size:12px;letter-spacing:2px}.mark{zoom:.8}header .outline{font-size:14px;padding:0 14px;min-height:42px}header .outline svg{display:none}.copy{padding:56px 0 40px}.label{font-size:12px;letter-spacing:1.5px;gap:8px}.label:before{width:22px}h1{font-size:10.6vw;margin:20px 0}.copy p{font-size:17px;max-width:340px}.actions{flex-direction:column;gap:20px;align-items:flex-start;margin-top:26px}.play span{width:36px;height:36px}.controls{display:none}.tabs{width:100%}.tabs button{font-size:15px;flex-direction:column;gap:8px}.bottom{margin-bottom:26px}.grid{grid-template-columns:1fr;gap:18px}.card{aspect-ratio:1.3}.card b{font-size:36px}.split{gap:32px}h2{font-size:40px}.brand+.outline{display:none}.compare{aspect-ratio:1.15}footer{flex-direction:column;align-items:flex-start}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+section{padding:clamp(44px,5vw,84px) var(--pad)}
+.hero{min-height:clamp(590px,78svh,880px)}
+.hero .scene:first-child{object-position:65% 58%}
+.hero:after{background:linear-gradient(90deg,#051c21e8,#051c21aa 43%,transparent 85%),linear-gradient(#001c2255,transparent 40%,#001c2280)}
+.copy{padding:60px 0}.hero h1{font-size:clamp(68px,6.6vw,118px)}
+.bottom{border-top:1px solid #ffffff55;padding-top:21px;font-size:14px}.bottom a{display:flex;gap:14px;align-items:center}.bottom span{color:var(--mint)}
+h2{font-size:clamp(44px,4.2vw,80px);margin:16px 0 24px;text-wrap:balance}
+.duo,.pair{display:grid;grid-template-columns:1fr 1fr;gap:6vw;align-items:center}
+.duo p,.pair p,details p{font-size:17px;line-height:1.6;color:#415961;max-width:56ch}
+details{border-bottom:1px solid #153f4133}summary{cursor:pointer;list-style:none;padding:16px 0;font-size:19px;display:flex;justify-content:space-between;align-items:center;gap:14px}summary:after{content:'+';color:#13796e;font-size:24px}details[open] summary:after{content:'−'}details p{padding-bottom:18px}
+.link{display:inline-block;border-bottom:1px solid;color:#106960;font-weight:600;margin:14px 0}
+#servicios{align-items:start}#servicios .label{margin-top:12px}
+#metodo{background:#e7efeb}.photo{position:relative;overflow:hidden;border-radius:16px;width:100%;display:block}.photo img{height:100%;transition:.5s}.photo:hover img{transform:scale(1.04)}.process{aspect-ratio:1.18}.process img{object-position:37% center}.photo .play{position:absolute;left:5%;bottom:6%;background:#062026db;color:white;padding:7px 18px 7px 8px;border-radius:50px}
+#metodo summary{font-size:17px}#metodo p{margin-bottom:10px}
+.frame{position:relative;aspect-ratio:1.65;overflow:hidden;border-radius:14px;--x:50%}.frame img{position:absolute;inset:0;height:100%}.before{clip-path:inset(0 calc(100% - var(--x)) 0 0)}.frame input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize}.frame:focus-within{outline:3px solid teal}.frame b{position:absolute;top:6%;left:5%;background:#08232bc9;color:white;padding:5px 12px;font-size:13px;border-radius:22px}.frame b+b{left:auto;right:5%}.frame i{position:absolute;left:var(--x);height:100%;border-left:2px solid white}.frame i:after{content:'↔';position:absolute;top:50%;transform:translate(-50%,-50%);background:white;font:24px/44px Arial;width:44px;text-align:center;border-radius:50%}
+#respaldo{background:#081f2c;color:white}#respaldo em,#respaldo .label,#respaldo button{color:#efd39e}.pair{gap:3vw;margin-top:38px}.pair article{display:grid;grid-template-columns:36% 1fr;gap:2vw;align-items:center}.pair p{color:#dbe4e5;font-size:16px}.pair h3{font:normal 30px/1.1 Georgia;margin-bottom:14px}.pair .photo{aspect-ratio:9/15}.pair .play{inset:auto auto 10px 10px;padding:0}.pair .link{font-size:14px}
+dialog{padding:0;border:none;border-radius:16px;background:#051c22;overflow:hidden}dialog::backdrop{background:#021114e6}video{display:block;width:min(91vw,48svh);aspect-ratio:9/16}dialog button{position:absolute;right:10px;top:10px;background:#11262ea8;color:white;width:42px;height:42px;border-radius:50%;font-size:24px}
+footer{background:#0e353b;color:white;padding:30px var(--pad);gap:16px}.end{background:#dcefe9;text-align:center}.end .btn{background:#10383d;color:white}.end .btn:hover{background:#147067}
+@media(max-width:1000px){.pair{grid-template-columns:1fr}.pair article{grid-template-columns:145px 1fr;gap:22px}.duo{gap:4vw}}
+@media(max-width:760px){.duo{grid-template-columns:1fr;gap:22px}.hero{min-height:clamp(570px,80svh,760px)}.hero h1{font-size:9.9vw}.hero:after{background:linear-gradient(90deg,#031b22df,#031b2238),linear-gradient(transparent,#031b2244)}.bottom{font-size:12px;gap:8px}.bottom span{display:none}.copy{padding:48px 0}.process{aspect-ratio:1.5}.pair article{grid-template-columns:31% 1fr;gap:16px}.pair h3{font-size:23px}.pair p{font-size:15px}.pair{gap:28px}.pair .link{margin:10px 0 0}.pair .photo{aspect-ratio:9/16}h2{font-size:39px}.duo p,details p{font-size:16px}summary{font-size:17px;padding:12px 0}#metodo .photo{order:2}.pair .play span{width:30px;height:30px}footer{font-size:14px}}
+dialog:has(video){width:fit-content;max-height:94svh}
 
-  <main>
-    <section class="cleaning30-hero" aria-labelledby="cleaning30-title">
-      <div class="cleaning30-layout">
-        <div class="cleaning30-copy-wrap">
-          <div class="cleaning30-copy" data-reveal>
-            <span class="cleaning30-kicker">Servicio de limpieza profesional para hogares</span>
-            <h1 class="cleaning30-title" id="cleaning30-title">Cleaning <span class="cleaning30-number">30</span></h1>
-            <p class="cleaning30-headline">Estamos tan seguros de nuestra calidad que te damos 30 días de respaldo.</p>
-            <p class="cleaning30-body">Garantizamos cada detalle de nuestro protocolo. Si algo quedó fuera del estándar Cleaning, volvemos a corregirlo sin cargo.</p>
-            <a class="cleaning30-cta" href="https://wa.me/5491158817248?text=Hola%2C%20quiero%20cotizar%20una%20limpieza%20de%20tapizados%20en%20mi%20hogar" target="_blank" rel="noopener noreferrer"><span>Cotizá tu servicio</span><span class="cleaning30-cta-arrow" aria-hidden="true">→</span></a>
-            <div class="cleaning30-footline">Más que limpieza, bienestar</div>
-          </div>
-        </div>
-        <div class="cleaning30-visual" role="img" aria-label="Sillón claro en un hogar después de la limpieza profesional">
-          <div class="cleaning30-signature">Hogares más limpios,<br>vidas más tranquilas</div>
-        </div>
-      </div>
-    </section>
+@media(max-width:380px){header .outline{display:none}.burger{margin-left:auto}.bottom{font-size:11px}}header{position:relative;z-index:10;padding:0 var(--pad);height:108px;background:white;color:#102a3b}
+header .brand img{object-fit:contain;width:136px;height:94px}
+header .outline{color:#fff;background:#0b454a}
+nav a:hover{color:#11776c}
+.hero{min-height:clamp(480px,65svh,850px)}
+#servicios{display:block;padding-block:clamp(28px,3vw,48px)}
+#servicios>div:first-child{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin-bottom:20px}
+#servicios .label{display:none}
+#servicios h2{margin:0;font-size:clamp(36px,3.5vw,66px)}
+#servicios p{font-size:16px}
+#list{display:grid;grid-template-columns:repeat(3,1fr);gap:0 3vw}
+#list button{display:flex;align-items:center;justify-content:space-between;text-align:left;gap:8px;border-top:1px solid #bccfcc;font-size:clamp(16px,1.28vw,21px);padding:15px 0;line-height:1.25}
+#list button:after{content:'+';color:#13796e;font-size:23px;font-weight:300}
+#list button[aria-expanded=true]:after{content:'−'}
+#list button:hover,#list button[aria-expanded=true]{color:#097467}
+#info:not([hidden]){display:flex;gap:16px;align-items:center;justify-content:space-between;padding:18px 22px;background:#e5efec;border-radius:12px;margin-top:6px}
+#info p{max-width:72ch}#info a{flex:none}
+@media(max-width:950px){nav.show{color:white;top:96%}nav a:hover{color:var(--mint)}#servicios>div:first-child{display:block}#servicios h2{margin-bottom:8px}}
+@media(max-width:700px){header{height:88px}header .brand img{width:108px;height:76px}.hero{min-height:clamp(440px,63svh,680px)}#list{grid-template-columns:1fr 1fr;column-gap:5vw}#list button{font-size:15px;min-height:59px;padding:9px 0}#list button:after{font-size:18px}#servicios p{font-size:15px}#servicios>div:first-child{margin-bottom:14px}#info:not([hidden]){align-items:start;flex-direction:column;padding:14px}#info a{font-size:14px;padding:0 15px}}
+@media(max-width:760px){.hero h1{font-size:9.15vw}.hero h1 em{font-size:1.07em}}
+</style></head><body><header><a class="brand" href="https://www.cleaningservices.com.ar/"><img src="assets/hogar-v3/hogar.png" alt="Cleaning Services Hogar"></a>
+<nav id="nav"><a href="#servicios">Servicios</a><a href="#metodo">Método</a><a href="#resultados">Resultados</a><a href="#respaldo">Respaldo</a><a href="#preguntas">Preguntas</a></nav>
+<a class="btn outline" href="#contacto">Contacto ↗</a><button class="burger" aria-label="Menú" aria-expanded="false" onclick="menu()">☰</button></header><div class="hero" id="inicio"><img class="scene on" src="assets/lab-editorial.webp" alt="Sillón de lino en un living luminoso">
 
-    <div class="trust-bar"><div class="container trust-grid"><div class="trust-item"><strong>Servicio a domicilio</strong><span>Trabajamos en el lugar, con orden y cuidado del entorno.</span></div><div class="trust-item"><strong>Diagnóstico previo</strong><span>Revisamos material, manchas, olores y nivel de uso.</span></div><div class="trust-item"><strong>Sistema profesional</strong><span>Producto, técnica y tiempo se adaptan a cada tapizado.</span></div><div class="trust-item"><strong>Canning · GBA</strong><span>Coordinación directa y atención personalizada.</span></div></div></div>
-
-    <section class="section section-white" id="servicios">
-      <div class="container">
-        <div class="section-head" data-reveal><div><span class="overline">Qué podemos recuperar</span><h2>Soluciones para los tapizados que forman parte de <span class="serif">tu vida diaria.</span></h2></div><p>No ofrecemos una limpieza genérica. Cada pieza se evalúa por separado para definir qué nivel de intervención necesita.</p></div>
-        <div class="service-grid">
-          <article class="service-card" data-reveal><span class="service-icon">SO</span><h3>Sillones y sofás</h3><p>Limpieza profunda de cuerpos, respaldos, apoyabrazos, almohadones y rincones de mayor contacto.</p><a href="https://wa.me/5491158817248?text=Hola%2C%20quiero%20consultar%20por%20la%20limpieza%20de%20un%20sill%C3%B3n">Consultar →</a></article>
-          <article class="service-card" data-reveal><span class="service-icon">CO</span><h3>Colchones</h3><p>Tratamiento de suciedad, materia orgánica y olores con extracción profunda y secado acelerado.</p><a href="https://wa.me/5491158817248?text=Hola%2C%20quiero%20consultar%20por%20la%20limpieza%20de%20un%20colch%C3%B3n">Consultar →</a></article>
-          <article class="service-card" data-reveal><span class="service-icon">SI</span><h3>Sillas y banquetas</h3><p>Ideal para juegos de comedor, desayunadores y piezas de uso frecuente con manchas localizadas.</p><a href="https://wa.me/5491158817248?text=Hola%2C%20quiero%20consultar%20por%20la%20limpieza%20de%20sillas">Consultar →</a></article>
-          <article class="service-card" data-reveal><span class="service-icon">AL</span><h3>Alfombras</h3><p>Limpieza según tipo de fibra, base, tamaño, tránsito y condiciones particulares de la pieza.</p><a href="https://wa.me/5491158817248?text=Hola%2C%20quiero%20consultar%20por%20la%20limpieza%20de%20una%20alfombra">Consultar →</a></article>
-          <article class="service-card" data-reveal><span class="service-icon">AU</span><h3>Interior de vehículos</h3><p>Butacas, respaldos y superficies textiles para recuperar higiene y presentación interior.</p><a href="https://wa.me/5491158817248?text=Hola%2C%20quiero%20consultar%20por%20la%20limpieza%20interior%20de%20un%20veh%C3%ADculo">Consultar →</a></article>
-          <article class="service-card" data-reveal><span class="service-icon">MO</span><h3>Manchas y olores</h3><p>Evaluación específica para seleccionar el protocolo adecuado y explicarte qué resultado es razonable esperar.</p><a href="https://wa.me/5491158817248?text=Hola%2C%20quiero%20consultar%20por%20una%20mancha%20u%20olor%20en%20un%20tapizado">Consultar →</a></article>
-        </div>
-      </div>
-    </section>
-
-    <section class="report-proof" id="informe">
-      <div class="container report-layout">
-        <div class="report-copy" data-reveal>
-          <span class="overline">Informe post-servicio</span>
-          <h2>El resultado queda respaldado, no sólo <span class="serif">a la vista.</span></h2>
-          <p>Al finalizar podés recibir un informe digital con el registro visual del trabajo, el tratamiento aplicado sobre la fibra y las recomendaciones para conservar el resultado.</p>
-          <div class="report-points">
-            <div class="report-point"><span>01</span><div><strong>Antes y después</strong><p>Comparación fotográfica del estado inicial y la terminación obtenida.</p></div></div>
-            <div class="report-point"><span>02</span><div><strong>Tratamiento documentado</strong><p>Servicio, proceso técnico y soluciones utilizadas en cada material.</p></div></div>
-            <div class="report-point"><span>03</span><div><strong>Cuidados posteriores</strong><p>Secado, ventilación, uso y mantenimiento recomendados.</p></div></div>
-          </div>
-        </div>
-        <article class="report-document" data-reveal aria-label="Vista representativa del informe post-servicio">
-          <div class="report-document-head"><strong>CLEANING SERVICES · HOGAR</strong><span>Servicio finalizado</span></div>
-          <h3>Informe post-servicio</h3><p>Registro visual y técnico del trabajo realizado</p>
-          <div class="report-comparison"><figure class="report-photo"><img src="assets/premium/hogar-antes.webp" alt="Sillón antes de la limpieza profesional"><figcaption>Antes</figcaption></figure><figure class="report-photo"><img src="assets/premium/hogar-despues.webp" alt="Sillón después de la limpieza profesional"><figcaption>Después</figcaption></figure></div>
-          <div class="report-tech"><div><strong>Tratamiento aplicado</strong><span>Limpieza profesional, extracción profunda y secado controlado.</span></div><div><strong>Recomendación</strong><span>Ventilación, tiempo de uso y mantenimiento periódico sugerido.</span></div></div>
-        </article>
-      </div>
-    </section>
-
-    <section class="section section-dark" id="sistema">
-      <div class="container split-layout">
-        <div class="split-copy" data-reveal><span class="overline">Sistema Cleaning</span><h2>No buscamos disimular. Trabajamos <span class="serif">dentro de la fibra.</span></h2><p>La limpieza efectiva combina observación, química, acción mecánica, extracción y control de humedad. Elegimos cada variable según el material.</p></div>
-        <div class="method-list" data-reveal>
-          <div class="method-step"><span>01</span><div><h3>Inspección y diagnóstico</h3><p>Identificamos tela, suciedad, manchas, olores, decoloraciones y riesgos.</p></div></div>
-          <div class="method-step"><span>02</span><div><h3>Aspirado y preparación</h3><p>Retiramos suciedad suelta y preparamos la superficie para el tratamiento.</p></div></div>
-          <div class="method-step"><span>03</span><div><h3>Tratamiento de la fibra</h3><p>Seleccionamos producto, dilución, tiempo de acción, cepillado y temperatura.</p></div></div>
-          <div class="method-step"><span>04</span><div><h3>Inyección y extracción</h3><p>Retiramos suciedad y residuos desde el interior controlando la humedad.</p></div></div>
-          <div class="method-step"><span>05</span><div><h3>Secado y revisión final</h3><p>Aceleramos el secado, controlamos el resultado y recomendamos cuidados posteriores.</p></div></div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section">
-      <div class="container">
-        <div class="section-head" data-reveal><div><span class="overline">Una experiencia cuidada</span><h2>Profesionalismo que también se nota <span class="serif">durante el servicio.</span></h2></div><p>La limpieza no termina en el tapizado: también importa cómo trabajamos dentro de tu casa.</p></div>
-        <div class="benefit-grid"><article class="benefit" data-reveal><b>01 · Claridad</b><h3>Te explicamos el proceso</h3><p>Qué se puede mejorar, qué limitaciones existen y qué cuidados convienen después.</p></article><article class="benefit" data-reveal><b>02 · Cuidado</b><h3>Protegemos el entorno</h3><p>Ordenamos el espacio de trabajo y cuidamos pisos, paredes y piezas cercanas.</p></article><article class="benefit" data-reveal><b>03 · Seguimiento</b><h3>Resultado y recomendaciones</h3><p>Revisamos la terminación y te indicamos ventilación, secado y tiempo de uso.</p></article></div>
-      </div>
-    </section>
-
-    <section class="section section-white">
-      <div class="container faq-layout"><div data-reveal><span class="overline">Preguntas frecuentes</span><h2>Antes de <span class="serif">coordinar.</span></h2></div><div class="faq-list" data-reveal><details><summary>¿Cuánto tarda en secar?</summary><p>Depende del material, el clima, la ventilación y el nivel de intervención. Utilizamos secado acelerado y te damos una estimación al finalizar.</p></details><details><summary>¿Todas las manchas salen?</summary><p>No siempre. La antigüedad, el producto aplicado previamente y el daño de la fibra influyen. Por eso evaluamos y comunicamos expectativas reales.</p></details><details><summary>¿Se puede usar el sillón el mismo día?</summary><p>En muchos casos sí, una vez que el material alcanza el nivel de secado recomendado. Te indicamos el momento adecuado.</p></details><details><summary>¿Cómo solicito una cotización?</summary><p>Envianos por WhatsApp fotos generales y de detalle, cantidad de piezas, localidad y cualquier información sobre manchas u olores.</p></details></div></div>
-    </section>
-
-    <section class="channel-cta" id="contacto"><div class="container cta-layout" data-reveal><h2>Contanos qué necesitás limpiar y te orientamos <span class="serif">con claridad.</span></h2><div class="cta-actions"><a class="button button-primary" href="https://wa.me/5491158817248?text=Hola%2C%20quiero%20cotizar%20una%20limpieza%20de%20tapizados%20en%20mi%20hogar" target="_blank" rel="noopener noreferrer">Escribir por WhatsApp</a><a class="button button-secondary" href="index.html">Ver toda la marca</a></div></div></section>
-  </main>
-  <footer class="channel-footer"><div class="container footer-row"><div class="footer-brand">CLEANING SERVICES · HOGAR</div><p>WhatsApp: 11-5881-7248<br><a href="mailto:hogar@cleaningservices.com.ar">hogar@cleaningservices.com.ar</a></p><div class="footer-links"><a href="https://www.instagram.com/cleaningcanning" target="_blank" rel="noopener noreferrer">@cleaningcanning</a><a href="https://wa.me/5491158817248" target="_blank" rel="noopener noreferrer">Escribir</a></div></div></footer>
-  <script src="channel.js"></script>
-</body>
-</html>
+<div class="copy"><div class="label">Cleaning Hogar</div><h1>Tu sillón favorito,<em>como el primer día.</em></h1>
+<p>Limpieza profunda de tapizados, colchones y alfombras en tu casa, en Canning y Zona Sur.</p>
+<div class="actions"><a class="btn wa"><svg viewBox="0 0 24 24"><path d="M4 17a10 10 0 1 1 4 4L2 22z"/><path fill="currentColor" stroke="none" d="M8 6q-3 1-1 5t7 6q4 1 4-3l-3-1.5-1.5 1.5q-3-1-4-4L11 9 9.5 6Z"/></svg> Cotizar por WhatsApp</a><button class="play" onclick="film(0)"><span></span>Ver cómo trabajamos</button></div></div>
+<div class="bottom"><a href="#servicios">Explorá los servicios ↓</a><a href="#respaldo"><span>Respaldo Cleaning 30 · </span> Protección Accidental 15 ↗</a></div></div>
+<main><section class="duo" id="servicios"><div><div class="label">Servicios a domicilio</div><h2>¿Qué querés <em>limpiar?</em></h2><p>Elegí un servicio para ver los detalles y cotizar.</p></div><div id="list"></div><div id="info" aria-live="polite" hidden></div></section>
+<section class="duo" id="metodo"><button class="photo process" onclick="film(0)"><img src="assets/system-process.webp" alt="Extracción sobre un tapizado"><span class="play"><span></span>Ver el método · 0:34</span></button>
+<div><div class="label">Método Cleaning</div><h2>La limpieza empieza <em>en la fibra.</em></h2><p>Primero evaluamos la tela y el origen de las manchas. Después elegimos el tratamiento y ajustamos la humedad y la extracción a cada pieza.</p>
+<details><summary>¿Cómo limpiamos en profundidad?</summary><p>En telas aptas, inyectamos la solución y extraemos la suciedad junto con la humedad. Cuando la pieza lo requiere, complementamos con vapor o secado asistido.</p></details>
+<details><summary>Manchas orgánicas y olores</summary><p>Para manchas de orina, sangre o vómito usamos BioActiv Pro, nuestro tratamiento biológico para la suciedad orgánica. Contanos qué pasó y si ya aplicaste algún producto.</p></details>
+<details><summary>Tapizados claros y manchas puntuales</summary><p>Usamos MLF Pro Clean como limpiador base. Para telas claras compatibles evaluamos el uso de OxiRestore, un restaurador con oxígeno activo.</p></details></div></section>
+<section class="duo" id="resultados"><div><div class="label">Antes y después</div><h2>Una mirada <em>de cerca.</em></h2><p>Deslizá la línea para comparar los asientos y los apoyabrazos. Esta muestra es ilustrativa. El resultado depende de la tela, el desgaste y la antigüedad de las manchas.</p></div>
+<div class="frame"><img src="assets/premium/hogar-despues.webp" alt="Sillón limpio"><img class="before" src="assets/premium/hogar-antes.webp" alt="Sillón antes de la limpieza"><b>Antes</b><b>Después</b><i></i><input type="range" min="0" max="100" value="50" aria-label="Comparar antes y después" oninput="this.parentElement.style.setProperty('--x',this.value+'%')"></div></section>
+<section id="respaldo"><div class="label">Después del servicio</div><h2>Tu tranquilidad <em>también cuenta.</em></h2><div class="pair">
+<article><button class="photo" onclick="film(1)" aria-label="Ver Respaldo Cleaning 30"><img src="assets/hogar-v3/p1.webp" alt=""><span class="play"><span></span></span></button><div><h3>Respaldo<br><em>Cleaning 30</em></h3><p>Si algo de nuestro trabajo no quedó como debería, tenés 30 días para avisarnos. Volvemos y lo corregimos sin cargo.</p><button class="link" onclick="film(1)">Ver video · 0:24</button></div></article>
+<article><button class="photo" onclick="film(2)" aria-label="Ver Protección Accidental"><img src="assets/hogar-v3/cafe.webp" alt=""><span class="play"><span></span></span></button><div><h3>Protección Accidental<br><em>Cleaning 15</em></h3><p>¿Se volcó café sobre el sillón recién limpio? Si ocurre un accidente cubierto en los primeros 15 días, volvemos a tratar la zona sin cargo.</p><button class="link" onclick="film(2)">Ver video · 0:19</button></div></article></div>
+<button class="link" style="margin:32px 0 0" onclick="wa('Hola, quiero conocer las condiciones de Cleaning 30 y Cleaning 15.')">Consultar condiciones por WhatsApp ↗</button></section>
+<section class="duo" id="preguntas"><div><div class="label">Antes de reservar</div><h2>Preguntas <em>frecuentes.</em></h2></div><div>
+<details><summary>¿Llegan a mi localidad?</summary><p>Trabajamos en Canning, Ezeiza, Monte Grande, Cañuelas, San Vicente, Adrogué, Lomas de Zamora y otras localidades de Zona Sur. Consultanos por tu barrio para confirmar disponibilidad.</p><a class="link wa" data-msg="Hola, quiero consultar si llegan a mi localidad.">Consultar cobertura ↗</a></details>
+<details><summary>¿Cuándo puedo volver a usar el sillón?</summary><p>Esperá a que el tejido se seque por completo. El tiempo varía según la tela, el ambiente y la ventilación. Al terminar, el equipo te indica cómo cuidarlo.</p></details>
+<details><summary>¿Salen todas las manchas?</summary><p>Depende de la fibra, el origen de la mancha y los tratamientos previos. Revisamos la zona y te contamos qué resultado podés esperar antes de empezar.</p></details>
+<details><summary>¿Qué necesito para cotizar?</summary><p>Contanos qué querés limpiar, cuántas piezas son y en qué localidad estás. Si tenés una foto, nos ayuda a evaluar el trabajo.</p></details></div></section>
+<section class="end" id="contacto"><h2>¿Lo vemos <em>juntos?</em></h2><a class="btn wa"><svg viewBox="0 0 24 24"><path d="M4 17a10 10 0 1 1 4 4L2 22z"/><path fill="currentColor" stroke="none" d="M8 6q-3 1-1 5t7 6q4 1 4-3l-3-1.5-1.5 1.5q-3-1-4-4L11 9 9.5 6Z"/></svg> Pedir presupuesto</a></section></main>
+<footer><a href="https://www.cleaningservices.com.ar/">← Cleaning Services</a><a href="https://www.instagram.com/cleaningcanning/">@cleaningcanning ↗</a><a href="#inicio">Volver arriba ↑</a></footer>
+<dialog aria-label="Video de Cleaning Hogar"><video controls playsinline></video><button aria-label="Cerrar" onclick="dlg.close()">✕</button></dialog>
+<script>
+const dlg=document.querySelector('dialog'),vid=document.querySelector('video'),navEl=document.querySelector('nav');
+function menu(){document.querySelector('.burger').setAttribute('aria-expanded',navEl.classList.toggle('show'))}
+navEl.onclick=()=>{if(navEl.classList.contains('show'))menu()};
+const films=['assets/hogar-v3/v0.mp4','assets/hogar-v3/v1.mp4','assets/hogar-v3/v2.mp4'];
+function film(n){vid.src=films[n];dlg.showModal();vid.play().catch(()=>{})}
+dlg.onclose=()=>{if(dlg.open)return;vid.pause();vid.removeAttribute('src');vid.load()};dlg.onclick=e=>{if(e.target===dlg)dlg.close()};
+const url=t=>'https://wa.me/5491158817248?text='+encodeURIComponent(t);
+function wa(t){window.open(url(t),'_blank','noopener')}
+for(const [name,info] of [['Sillones y sillas','Tratamos asientos, respaldos, apoyabrazos y almohadones según el material. Para cotizar, indicá la cantidad de cuerpos o sillas.'],['Colchones y sommiers','Evaluamos las manchas y los olores antes de tratar el tapizado. Indicanos la medida y si querés incluir la base o el respaldo.'],['Alfombras','Revisamos el tipo de fibra, las zonas de paso y las manchas puntuales. Pasanos el largo y el ancho aproximados.'],['Cortinas','Evaluamos el tejido y el revestimiento para definir cómo tratar cada paño de voile o blackout.'],['Cuero y cuerina','Revisamos el estado de la superficie y hacemos una limpieza adaptada al acabado de la pieza.'],['Interiores de vehículos','Limpiamos butacas, alfombras e interior. Necesitamos un espacio privado donde trabajar con el vehículo.']]){
+const btn=document.createElement('button'),box=document.getElementById('info');
+btn.textContent=name;btn.setAttribute('aria-expanded','false');btn.setAttribute('aria-controls','info');
+btn.onclick=()=>{const open=btn.getAttribute('aria-expanded')==='true';
+document.querySelectorAll('#list button').forEach(b=>b.setAttribute('aria-expanded','false'));
+box.hidden=open;if(open)return;
+btn.setAttribute('aria-expanded','true');
+box.innerHTML='<div><strong>'+name+'</strong><p>'+info+'</p></div><a class="btn" target="_blank" rel="noopener">Cotizar por WhatsApp ↗</a>';
+box.querySelector('a').href=url('Hola, quiero cotizar la limpieza de '+name.toLowerCase()+'.');
+box.scrollIntoView({block:'nearest',behavior:'smooth'})};
+document.getElementById('list').append(btn)}
+document.querySelectorAll('a.wa').forEach(a=>{a.href=url(a.dataset.msg||'Hola, quiero cotizar una limpieza de tapizados para mi hogar.');a.target='_blank';a.rel='noopener'})
+</script></body></html>
